@@ -1,0 +1,30 @@
+# Exchange numbers between two variables
+
+# Method 1: Using a temporary variable
+a = 10
+b = 20
+c = 30
+print(f"Before swap: a = {a}, b = {b}, c = {c}")
+
+temp = a
+a = b
+b = temp
+print(f"After swap: a = {a}, b = {b}")
+
+# Method 2: Using tuple unpacking (Pythonic way)
+x = 5
+y = 15
+print(f"\nBefore swap: x = {x}, y = {y}")
+
+x, y = y, x
+print(f"After swap: x = {x}, y = {y}")
+
+# Method 3: Using arithmetic operations
+p = 7
+q = 3
+print(f"\nBefore swap: p = {p}, q = {q}")
+
+p = p + q
+q = p - q
+p = p - q
+print(f"After swap: p = {p}, q = {q}")
